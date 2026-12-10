@@ -1,0 +1,159 @@
+{
+  "name": "Performance Logística - Distribuidora de Alimentos",
+  "dataColors": [
+    "#1F4E78",
+    "#2E86AB",
+    "#4CAF91",
+    "#F2A541",
+    "#D9633B",
+    "#8E7CC3",
+    "#5B8C5A",
+    "#C94C4C"
+  ],
+  "background": "#FFFFFF",
+  "foreground": "#252423",
+  "tableAccent": "#1F4E78",
+  "good": "#4CAF91",
+  "neutral": "#F2A541",
+  "bad": "#C94C4C",
+  "maximum": "#1F4E78",
+  "center": "#F2A541",
+  "minimum": "#C94C4C",
+  "null": "#D9D9D9",
+  "textClasses": {
+    "title": {
+      "fontFace": "Segoe UI Semibold",
+      "fontSize": 14,
+      "color": "#1F4E78"
+    },
+    "header": {
+      "fontFace": "Segoe UI Semibold",
+      "fontSize": 11,
+      "color": "#252423"
+    },
+    "label": {
+      "fontFace": "Segoe UI",
+      "fontSize": 10,
+      "color": "#4D4D4D"
+    },
+    "callout": {
+      "fontFace": "Segoe UI Semibold",
+      "fontSize": 32,
+      "color": "#1F4E78"
+    }
+  },
+  "visualStyles": {
+    "*": {
+      "*": {
+        "background": [{ "show": false }],
+        "border": [{ "show": false }],
+        "outspacePane": [{ "backgroundColor": { "solid": { "color": "#FFFFFF" } } }],
+        "title": [
+          {
+            "show": true,
+            "fontColor": { "solid": { "color": "#1F4E78" } },
+            "fontSize": 14,
+            "background": { "solid": { "color": "#FFFFFF" } },
+            "alignment": "left"
+          }
+        ],
+        "visualHeader": [{ "background": { "solid": { "color": "#FFFFFF" } } }]
+      }
+    },
+    "card": {
+      "*": {
+        "labels": [
+          {
+            "color": { "solid": { "color": "#1F4E78" } },
+            "fontSize": 32,
+            "fontFamily": "Segoe UI Semibold"
+          }
+        ],
+        "categoryLabels": [
+          {
+            "color": { "solid": { "color": "#4D4D4D" } },
+            "fontSize": 12
+          }
+        ]
+      }
+    },
+    "columnChart": {
+      "*": {
+        "dataPoint": [{ "defaultColor": { "solid": { "color": "#2E86AB" } } }],
+        "categoryAxis": [{ "gridlineColor": { "solid": { "color": "#E6E6E6" } } }],
+        "valueAxis": [{ "gridlineColor": { "solid": { "color": "#E6E6E6" } } }]
+      }
+    },
+    "clusteredColumnChart": {
+      "*": {
+        "dataPoint": [{ "defaultColor": { "solid": { "color": "#2E86AB" } } }]
+      }
+    },
+    "barChart": {
+      "*": {
+        "dataPoint": [{ "defaultColor": { "solid": { "color": "#2E86AB" } } }]
+      }
+    },
+    "lineChart": {
+      "*": {
+        "dataPoint": [{ "defaultColor": { "solid": { "color": "#1F4E78" } } }],
+        "line": [{ "lineThickness": 3 }]
+      }
+    },
+    "pieChart": {
+      "*": {
+        "dataPoint": [{ "defaultColor": { "solid": { "color": "#2E86AB" } } }]
+      }
+    },
+    "tableEx": {
+      "*": {
+        "grid": [
+          {
+            "gridVertical": false,
+            "rowPadding": 6
+          }
+        ],
+        "columnHeaders": [
+          {
+            "fontColor": { "solid": { "color": "#FFFFFF" } },
+            "backColor": { "solid": { "color": "#1F4E78" } },
+            "fontSize": 11,
+            "bold": true
+          }
+        ],
+        "values": [
+          {
+            "fontSize": 10,
+            "backColorPrimary": { "solid": { "color": "#FFFFFF" } },
+            "backColorSecondary": { "solid": { "color": "#F2F6FA" } }
+          }
+        ],
+        "total": [
+          {
+            "fontColor": { "solid": { "color": "#1F4E78" } },
+            "backColor": { "solid": { "color": "#DCE6F1" } },
+            "bold": true
+          }
+        ]
+      }
+    },
+    "slicer": {
+      "*": {
+        "header": [
+          {
+            "show": true,
+            "fontColor": { "solid": { "color": "#1F4E78" } },
+            "background": { "solid": { "color": "#FFFFFF" } },
+            "fontSize": 11
+          }
+        ],
+        "items": [
+          {
+            "fontColor": { "solid": { "color": "#252423" } },
+            "background": { "solid": { "color": "#FFFFFF" } }
+          }
+        ]
+      }
+    }
+  }
+}
